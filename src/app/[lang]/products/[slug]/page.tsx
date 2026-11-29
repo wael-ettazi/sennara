@@ -14,6 +14,7 @@ import { getDictionary, getLang } from "@/i18n/server";
 import { formatPrice } from "@/lib/format/money";
 import { getActiveProductSlugs, getProductBySlug } from "@/lib/data/products";
 import { SITE_URL } from "@/lib/constants/strings";
+import { productPhotoAlt } from "@/lib/content/product-photos";
 
 /**
  * Product pages are the links shared on WhatsApp and Instagram, so they are
@@ -56,7 +57,7 @@ export async function generateMetadata({
       title: `${product.name} — ${formatPrice(product.price, lang)}`,
       description: product.description,
       images: product.images[0]
-        ? [{ url: product.images[0].url, alt: product.name }]
+        ? [{ url: product.images[0].url, alt: productPhotoAlt(product.images[0].url, product.nameLang, product.name) }]
         : undefined,
     },
   };
@@ -102,7 +103,7 @@ export default async function ProductPage({
       </nav>
 
       <div className="grid gap-8 lg:grid-cols-[minmax(0,1.4fr)_minmax(0,1fr)] lg:gap-16">
-        <ImageGallery images={product.images} alt={product.name} altLang={product.nameLang} />
+        <ImageGallery images={product.images} alt={productPhotoAlt(product.images[0]?.url, product.nameLang, product.name)} altLang={product.nameLang} />
 
         <div className="flex flex-col gap-6 lg:sticky lg:top-28 lg:self-start">
           <div className="flex flex-col gap-3">
