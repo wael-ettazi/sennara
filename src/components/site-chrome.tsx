@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 
 import { CartButton } from "@/components/cart/cart-sheet";
 import { InstagramIcon } from "@/components/icons";
@@ -32,8 +33,9 @@ export async function SiteHeader() {
           href={localePath(lang, "/")}
           lang="fr"
           dir="ltr"
-          className="py-2 font-heading text-[1.1875rem] leading-none font-semibold whitespace-nowrap sm:text-[1.75rem]"
+          className="flex items-center gap-2 py-2 font-heading text-[1.1875rem] leading-none font-semibold whitespace-nowrap sm:gap-2.5 sm:text-[1.75rem]"
         >
+          <Image src="/brand/sennara-logo-mark.svg" alt="" width={36} height={36} unoptimized className="size-7 sm:size-9" />
           {t.siteName}
         </Link>
 
