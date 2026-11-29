@@ -34,7 +34,8 @@ const PRODUCTS: {
   descriptionAr: string;
   /** ESTIMATE, in MAD. */
   priceMad: number;
-  image: string;
+  /** Photos in `public/products/`, main photo first. */
+  images: string[];
 }[] = [
   {
     slug: "sac-a-dos-vert-sauge",
@@ -45,7 +46,7 @@ const PRODUCTS: {
       "Sac à dos crocheté en point serré vert sauge, avec un rabat marron et deux boucles dorées.",
     descriptionAr: "حقيبة ظهر مشغولة بالكروشيه بلون أخضر فاتح، بغطاء بني وإبزيمين ذهبيين.",
     priceMad: 450, // estimate
-    image: "/products/sac-a-dos.jpg",
+    images: ["/products/sac-a-dos.jpg"],
   },
   {
     slug: "pochette-du-soir-noire",
@@ -56,7 +57,7 @@ const PRODUCTS: {
       "Pochette au crochet en fil noir légèrement brillant, avec une anse de perles noires et un fermoir doré.",
     descriptionAr: "حقيبة يد صغيرة مشغولة بالكروشيه بخيط أسود لامع، بيد من الخرز الأسود وقفل ذهبي.",
     priceMad: 400, // estimate
-    image: "/products/pochette-du-soir.jpg",
+    images: ["/products/pochette-du-soir.jpg"],
   },
   {
     slug: "beret-raye",
@@ -66,7 +67,7 @@ const PRODUCTS: {
     descriptionFr: "Béret au crochet à rayures orange, beige et crème, pour une touche chaleureuse.",
     descriptionAr: "بيريه مشغول بالكروشيه بخطوط برتقالية وبيج وكريمية، يضفي لمسة دافئة.",
     priceMad: 150, // estimate
-    image: "/products/beret-raye.jpg",
+    images: ["/products/beret-raye.jpg"],
   },
   {
     slug: "echarpes-en-maille",
@@ -77,7 +78,7 @@ const PRODUCTS: {
       "Écharpes en maille, grise, vert anis à franges et gris clair, pour les journées fraîches.",
     descriptionAr: "أوشحة محاكة بالرمادي الفاتح والأخضر مع الأهداب والرمادي الداكن، لأيام البرد.",
     priceMad: 200, // estimate, per scarf
-    image: "/products/echarpes.jpg",
+    images: ["/products/echarpes.jpg"],
   },
   {
     slug: "carre-granny-bleu",
@@ -87,8 +88,8 @@ const PRODUCTS: {
     descriptionFr:
       "Carré granny au crochet, du bleu roi au turquoise et au menthe autour d'un cœur bleu-gris.",
     descriptionAr: "مربع غراني مشغول بالكروشيه بدرجات الأزرق والتركوازي والنعناعي حول قلب أزرق رمادي.",
-    priceMad: 40, // estimate: a single square, not the blanket (no blanket photo yet)
-    image: "/products/carre-granny.jpg",
+    priceMad: 40, // estimate: a single square, not the blanket
+    images: ["/products/carre-granny.jpg"],
   },
   {
     slug: "lapin-amigurumi",
@@ -98,7 +99,7 @@ const PRODUCTS: {
     descriptionFr: "Petit lapin au crochet, marron et crème, aux longues oreilles.",
     descriptionAr: "أرنب صغير مشغول بالكروشيه بالبني والكريمي، بأذنين طويلتين.",
     priceMad: 180, // estimate
-    image: "/products/lapin-amigurumi.jpg",
+    images: ["/products/lapin-amigurumi.jpg"],
   },
   {
     slug: "sous-verres-fleurs",
@@ -109,7 +110,7 @@ const PRODUCTS: {
       "Sous-verres au crochet en forme de fleurs, dans des tons rose poudré et terre cuite.",
     descriptionAr: "قواعد أكواب مشغولة بالكروشيه على شكل زهور، بدرجات الوردي والقرميدي.",
     priceMad: 90, // estimate, for the set
-    image: "/products/sous-verres-fleurs.jpg",
+    images: ["/products/sous-verres-fleurs.jpg"],
   },
   {
     slug: "paniers-en-cordon",
@@ -121,7 +122,31 @@ const PRODUCTS: {
     descriptionAr:
       "سلتان صغيرتان من الحبل المشغول بالكروشيه بتدرجات الأحمر والبرتقالي، مع بطاقة خشبية.",
     priceMad: 160, // estimate, for the pair
-    image: "/products/paniers-cordon.jpg",
+    images: ["/products/paniers-cordon.jpg"],
+  },
+  // The two blankets come last: the newest piece is the one the home hero shows.
+  {
+    slug: "couverture-bebe-rose",
+    category: "maison-et-bebe",
+    nameFr: "Couverture bébé rose et crème",
+    nameAr: "بطانية أطفال وردية وكريمية",
+    descriptionFr:
+      "Couverture au crochet en étoile, dans des rayons rose et crème qui partent d'un cœur rose pâle.",
+    descriptionAr: "بطانية مشغولة بالكروشيه على شكل نجمة، بأشعة وردية وكريمية تنطلق من قلب وردي فاتح.",
+    priceMad: 380, // estimate (not in the original list: added with the third photo)
+    images: ["/products/couverture-bebe-rose.jpg"],
+  },
+  {
+    slug: "couverture-granny",
+    category: "maison-et-bebe",
+    nameFr: "Couverture en carrés granny",
+    nameAr: "بطانية من مربعات غراني",
+    descriptionFr:
+      "Couverture faite de carrés granny multicolores (rouge, bleu marine, orange, vert menthe), reliés par un liseré noir.",
+    descriptionAr:
+      "بطانية مصنوعة من مربعات غراني متعددة الألوان (أحمر وكحلي وبرتقالي وأخضر نعناعي)، موصولة بحاشية سوداء.",
+    priceMad: 500, // estimate
+    images: ["/products/couverture-granny.jpg", "/products/couverture-granny-2.jpg"],
   },
 ];
 
@@ -171,7 +196,9 @@ async function seed() {
 
     // Only this product's own photo rows are rewritten.
     await db.delete(productImages).where(eq(productImages.productId, row.id));
-    await db.insert(productImages).values({ productId: row.id, url: p.image, position: 0 });
+    await db
+      .insert(productImages)
+      .values(p.images.map((url, position) => ({ productId: row.id, url, position })));
   }
 
   console.log(`Seeded ${CATEGORIES.length} categories and ${PRODUCTS.length} products.`);

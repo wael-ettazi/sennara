@@ -38,6 +38,18 @@ export const PRODUCT_PHOTO_ALT: Record<string, { fr: string; ar: string }> = {
     fr: "Sous-verres au crochet en forme de fleurs, roses et orange, à côté d'une tasse de thé sur une table en bois clair",
     ar: "قواعد أكواب مشغولة بالكروشيه على شكل زهور وردية وبرتقالية بجانب فنجان شاي على طاولة خشبية فاتحة",
   },
+  "/products/couverture-granny.jpg": {
+    fr: "Gros plan sur un carré granny rouge, crème et vert menthe, bordé de noir, au milieu d'une couverture de carrés multicolores",
+    ar: "لقطة قريبة لمربع غراني أحمر وكريمي وأخضر نعناعي بحاشية سوداء وسط بطانة من مربعات متعددة الألوان",
+  },
+  "/products/couverture-granny-2.jpg": {
+    fr: "Gros plan sur un carré granny orange, bleu marine et lilas, bordé de noir, au milieu d'une couverture de carrés multicolores",
+    ar: "لقطة قريبة لمربع غراني برتقالي وكحلي وبنفسجي فاتح بحاشية سوداء وسط بطانة من مربعات متعددة الألوان",
+  },
+  "/products/couverture-bebe-rose.jpg": {
+    fr: "Gros plan sur une couverture au crochet en étoile, aux rayons rose et crème autour d'un cœur rose pâle",
+    ar: "لقطة قريبة لبطانية مشغولة بالكروشيه على شكل نجمة بأشعة وردية وكريمية حول قلب وردي فاتح",
+  },
   "/products/paniers-cordon.jpg": {
     fr: "Deux petits paniers en cordon crocheté, en dégradés de rouge et d'orange, avec une étiquette en bois",
     ar: "سلتان صغيرتان من الحبل المشغول بالكروشيه بتدرجات الأحمر والبرتقالي، مع بطاقة خشبية",
