@@ -1,8 +1,8 @@
-# Crochet by Nouhad
+# Sennara (صنارة)
 
-The online shop for Nouhad's handmade crochet, in **French** (the default) and
+The online shop for Sennara, a small handmade-crochet brand, in **French** (the default) and
 **Arabic** (right to left). Guest checkout with cash on delivery anywhere in
-Morocco; every order is then confirmed with Nouhad on WhatsApp. Nouhad manages
+Morocco; every order is then confirmed on WhatsApp. The shop owner manages
 pieces, photos, categories and orders in `/admin` (French only).
 
 - Shop: `/fr/...` and `/ar/...`. `/` sends a visitor to the language they
@@ -65,10 +65,10 @@ empty value. Never commit a real value.
 | --- | --- | --- |
 | `DATABASE_URL` | always | Postgres connection string (Neon). |
 | `AUTH_SECRET` | always | Signs the admin's session cookie. Generate one with `npx auth secret`. |
-| `NEXT_PUBLIC_WHATSAPP_NUMBER` | always | Nouhad's WhatsApp, digits only with the country code, no `+` (`2126…`). Every "order on WhatsApp" link uses it. A production build stops if it is missing, not Moroccan, or the placeholder `212600000000`. |
+| `NEXT_PUBLIC_WHATSAPP_NUMBER` | always | The shop's WhatsApp, digits only with the country code, no `+` (`2126…`). Every "order on WhatsApp" link uses it. A production build stops if it is missing, not Moroccan, or the placeholder `212600000000`. |
 | `NEXT_PUBLIC_SITE_URL` | production | The public address, no trailing slash (`https://example.com`). Used for canonical links, `hreflang`, the sitemap and link previews. On Vercel it falls back to the project's production URL (`VERCEL_PROJECT_PRODUCTION_URL`, then `VERCEL_URL`, both set by Vercel); elsewhere the build fails without it. |
 | `AUTH_TRUST_HOST` | off Vercel | Set to `true` when hosting anywhere other than Vercel or Cloudflare, or every admin login fails with `UntrustedHost`. |
-| `RESEND_API_KEY` | optional | With `ADMIN_NOTIFY_EMAIL`, emails Nouhad each new order through [Resend](https://resend.com). Without both, nothing is sent and orders still work. |
+| `RESEND_API_KEY` | optional | With `ADMIN_NOTIFY_EMAIL`, emails the shop owner each new order through [Resend](https://resend.com). Without both, nothing is sent and orders still work. |
 | `ADMIN_NOTIFY_EMAIL` | optional | Where that email goes. |
 | `RESEND_FROM` | optional | A sender verified in Resend. Without it, Resend's test sender is used, which only delivers to the Resend account's owner. |
 
@@ -90,7 +90,7 @@ tooling or the host, not by you.
 
 ### Photos
 
-- **Only photos of Nouhad's own work.** Never a stock picture, never an image
+- **Only photos of the shop's own work.** Never a stock picture, never an image
   taken from another website. Where there is no photo yet, the site shows a
   wool-white frame with faint crochet stitches and the piece's name.
 - In `/admin`, open a piece and paste the photo's **https link** (photos are
@@ -111,7 +111,7 @@ tooling or the host, not by you.
 
 ### The workshop photo
 
-The home page's *L'atelier* band takes one photo of Nouhad at work. Until
+The home page's *L'atelier* band takes one photo of the workshop. Until
 there is one, the band is text only. To add it, edit
 [`src/lib/content/site.ts`](src/lib/content/site.ts):
 
@@ -119,8 +119,8 @@ there is one, the band is text only. To add it, edit
 export const ATELIER_PHOTO = {
   url: "https://….public.blob.vercel-storage.com/atelier.jpg",
   alt: {
-    fr: "Les mains de Nouhad crochetant un sac en raphia",
-    ar: "يدا نهاد تحيكان حقيبة من الرافيا",
+    fr: "Des mains crochetant un sac en raphia",
+    ar: "يدان تحيكان حقيبة من الرافيا",
   },
 };
 ```
@@ -267,7 +267,7 @@ Say an "À propos" page at `/fr/a-propos` and `/ar/a-propos`:
 
 ## Still open
 
-- Nouhad's real photos, and her own words for the home page and *L'atelier*.
+- Real product and workshop photos, and the final wording for the home page and *L'atelier* (placeholders for now: no photo, no Instagram account).
 - The legal pages are placeholder text and must be written before launch.
 - Native review of the Arabic, including how the site addresses customers.
 - The old `*_en` columns are still in the database, unused.

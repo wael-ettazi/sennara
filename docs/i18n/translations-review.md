@@ -2,7 +2,7 @@
 
 **Status: every Arabic line below needs review by a native speaker before launch.**
 The translations were machine-assisted. None of them has been checked by a person who
-speaks Arabic natively, and none has been approved by Nouhad.
+speaks Arabic natively, and none has been approved by the shop owner.
 
 How to review: read the Arabic column against the French one. Correct the Arabic in the
 file named under each table, then tick the line here. Keys in the first column are the
@@ -25,8 +25,8 @@ These choices affect many lines, so it's worth settling them before line-by-line
 4. **Currency.** Prices on Arabic pages are formatted by the browser as `280,00 د.م.`
    (Western digits, comma decimal, the د.م. symbol). Some shops write `280 درهم`. This
    isn't in the dictionary; it comes from `formatPrice` in `src/lib/format/money.ts`.
-5. **Nouhad's name** is written نهاد inside Arabic sentences. The brand stays
-   "Crochet by Nouhad" in Latin letters, as decided.
+5. **The brand name** stays "Sennara" in Latin letters in the wordmark and metadata,
+   and is written صنارة inside Arabic running text (legal descriptions).
 6. **Moroccan or standard Arabic.** Everything is in Modern Standard Arabic. A few
    words could be more Moroccan (for example خرجات in the mini bag description is
    already colloquial). Decide how much Darija is welcome.
@@ -38,9 +38,9 @@ These choices affect many lines, so it's worth settling them before line-by-line
 
 | ✓ | Key | Français | العربية |
 |---|---|---|---|
-| ☐ | `siteName` | Crochet by Nouhad | Crochet by Nouhad |
+| ☐ | `siteName` | Sennara | Sennara |
 | ☐ | `tagline` | Créations au crochet, faites main | إبداعات كروشيه مصنوعة يدويًا |
-| ☐ | `meta.description` | Sacs, écharpes et accessoires réalisés à la main par Nouhad. Chaque pièce est unique, faite avec du temps et beaucoup de fil. | حقائب وأوشحة وإكسسوارات تصنعها نهاد بيديها. كل قطعة فريدة، صُنعت بكثير من الوقت والخيط. |
+| ☐ | `meta.description` | Sacs, écharpes et accessoires crochetés à la main. Chaque pièce est unique, faite avec du temps et beaucoup de fil. | حقائب وأوشحة وإكسسوارات مصنوعة يدويًا بالكروشيه. كل قطعة فريدة، صُنعت بكثير من الوقت والخيط. |
 | ☐ | `meta.notFoundTitle` | Page introuvable | الصفحة غير موجودة |
 | ☐ | `nav.label` | Navigation principale | التنقل الرئيسي |
 | ☐ | `nav.shop` | La boutique | المتجر |
@@ -50,7 +50,7 @@ These choices affect many lines, so it's worth settling them before line-by-line
 | ☐ | `nav.language` | Langue | اللغة |
 | ☐ | `hero.eyebrow` | Fait main au crochet | كروشيه مصنوع يدويًا |
 | ☐ | `hero.title` | Des pièces uniques, crochées une à une | قطع فريدة، تُحاك واحدةً تلو الأخرى |
-| ☐ | `hero.body` | Sacs, écharpes et accessoires réalisés à la main par Nouhad. Chaque pièce est unique, faite avec du temps et beaucoup de fil. | حقائب وأوشحة وإكسسوارات تصنعها نهاد بيديها. كل قطعة فريدة، صُنعت بكثير من الوقت والخيط. |
+| ☐ | `hero.body` | Sacs, écharpes et accessoires crochetés à la main. Chaque pièce est unique, faite avec du temps et beaucoup de fil. | حقائب وأوشحة وإكسسوارات مصنوعة يدويًا بالكروشيه. كل قطعة فريدة، صُنعت بكثير من الوقت والخيط. |
 | ☐ | `hero.ctaShop` | Voir la collection | عرض المجموعة |
 | ☐ | `hero.ctaWhatsapp` | Commander sur WhatsApp | الطلب عبر واتساب |
 | ☐ | `hero.note` | Paiement à la livraison · Livraison partout au Maroc | الدفع عند الاستلام · التوصيل إلى جميع أنحاء المغرب |
@@ -133,12 +133,12 @@ These choices affect many lines, so it's worth settling them before line-by-line
 | ☐ | `checkout.errors.addressLong` | Adresse trop longue (300 caractères maximum). | العنوان طويل جدًا (300 حرف كحد أقصى). |
 | ☐ | `checkout.errors.notesLong` | Message trop long (500 caractères maximum). | الرسالة طويلة جدًا (500 حرف كحد أقصى). |
 | ☐ | `order.title` | Commande reçue | تم استلام الطلب |
-| ☐ | `order.body` | Nouhad vous contactera sur WhatsApp pour confirmer votre commande. | ستتواصل معكم نهاد عبر واتساب لتأكيد الطلب. |
+| ☐ | `order.body` | Nous vous contacterons sur WhatsApp pour confirmer votre commande. | سنتواصل معكم عبر واتساب لتأكيد الطلب. |
 | ☐ | `order.reference` | Numéro de commande | رقم الطلب |
 | ☐ | `order.itemFallback` | Pièce | قطعة |
 | ☐ | `order.keepShopping` | Retourner à la boutique | العودة إلى المتجر |
 | ☐ | `order.whatsapp` | Accélérer : envoyer ma commande sur WhatsApp | للتسريع: إرسال طلبي عبر واتساب |
-| ☐ | `order.whatsappOptional` | Facultatif — Nouhad vous contactera de toute façon. | اختياري — ستتواصل معكم نهاد على أي حال. |
+| ☐ | `order.whatsappOptional` | Facultatif — nous vous contacterons de toute façon. | اختياري — سنتواصل معكم على أي حال. |
 | ☐ | `order.notFound` | Cette commande est introuvable. | هذا الطلب غير موجود. |
 | ☐ | `orderStatus.new` | Reçue | مستلَم |
 | ☐ | `orderStatus.confirmed` | Confirmée | مؤكَّد |
@@ -164,7 +164,7 @@ These choices affect many lines, so it's worth settling them before line-by-line
 | ☐ | `legal.placeholder` | Texte de remplacement — à compléter avant la mise en ligne. | نص مؤقت — يُستكمل قبل النشر. |
 | ☐ | `legal.toComplete` ⚠️ | Texte à compléter. | نص يُستكمل لاحقًا. |
 | ☐ | `legal.terms.title` ⚠️ | Conditions générales de vente | الشروط العامة للبيع |
-| ☐ | `legal.terms.description` ⚠️ | Conditions générales de vente de Crochet by Nouhad — créations artisanales au crochet, paiement à la livraison. | الشروط العامة للبيع لدى Crochet by Nouhad — إبداعات كروشيه حرفية، والدفع عند الاستلام. |
+| ☐ | `legal.terms.description` ⚠️ | Conditions générales de vente de Sennara — créations artisanales au crochet, paiement à la livraison. | الشروط العامة للبيع لدى صنارة — إبداعات كروشيه حرفية، والدفع عند الاستلام. |
 | ☐ | `legal.terms.sections.0.title` ⚠️ | Produits | المنتجات |
 | ☐ | `legal.terms.sections.0.body` ⚠️ | Chaque pièce est confectionnée à la main. De légères variations de couleur et de forme font partie de l'aspect artisanal du produit. | كل قطعة مصنوعة يدويًا. الاختلافات الطفيفة في اللون والشكل جزء من طابعها الحرفي. |
 | ☐ | `legal.terms.sections.1.title` ⚠️ | Prix et paiement | الأسعار والدفع |
@@ -176,7 +176,7 @@ These choices affect many lines, so it's worth settling them before line-by-line
 | ☐ | `legal.terms.sections.4.title` ⚠️ | Contact | التواصل |
 | ☐ | `legal.terms.sections.4.body` ⚠️ | Pour toute question, écrivez-nous sur WhatsApp ou Instagram via les liens en bas de page. | لأي سؤال، راسلونا على واتساب أو إنستغرام عبر الروابط أسفل الصفحة. |
 | ☐ | `legal.privacy.title` ⚠️ | Politique de confidentialité | سياسة الخصوصية |
-| ☐ | `legal.privacy.description` ⚠️ | Politique de confidentialité de Crochet by Nouhad — quelles données sont collectées lors d'une commande et comment elles sont utilisées. | سياسة الخصوصية لدى Crochet by Nouhad — ما البيانات التي تُجمع عند الطلب وكيف تُستخدم. |
+| ☐ | `legal.privacy.description` ⚠️ | Politique de confidentialité de Sennara — quelles données sont collectées lors d'une commande et comment elles sont utilisées. | سياسة الخصوصية لدى صنارة — ما البيانات التي تُجمع عند الطلب وكيف تُستخدم. |
 | ☐ | `legal.privacy.sections.0.title` ⚠️ | Données collectées | البيانات المجمَّعة |
 | ☐ | `legal.privacy.sections.0.body` ⚠️ | Lors d'une commande, nous enregistrons votre nom, votre numéro de téléphone, votre ville et votre adresse de livraison. Ces informations servent uniquement à traiter et livrer votre commande. | عند الطلب، نسجّل اسمكم ورقم هاتفكم ومدينتكم وعنوان التوصيل. تُستخدم هذه المعلومات فقط لمعالجة طلبكم وتوصيله. |
 | ☐ | `legal.privacy.sections.1.title` ⚠️ | Paiement | الدفع |
@@ -235,16 +235,16 @@ ordering flow (form, WhatsApp confirmation, cash on delivery).
 | ☐ | `nav.atelier` | L’atelier | الورشة |
 | ☐ | `hero.note` (reworded, no more "·") | Paiement à la livraison, partout au Maroc. | الدفع عند الاستلام، في جميع أنحاء المغرب. |
 | ☐ | `home.atelierTitle` | L’atelier | الورشة |
-| ☐ | `home.atelierBody` | Chaque pièce est crochetée à la main par Nouhad, chez elle, au Maroc. Aucune n’existe en double : quand une pièce est vendue, elle reste ici, marquée « Vendu », pour montrer ce que ses mains savent faire. | تحيك نهاد كل قطعة بيديها، في بيتها بالمغرب. لا توجد قطعتان متشابهتان: عندما تُباع قطعة تبقى هنا، مع إشارة «بيعت»، لتُظهر ما تصنعه يداها. |
+| ☐ | `home.atelierBody` | Chaque pièce est crochetée à la main, au Maroc. Aucune n’existe en double : quand une pièce est vendue, elle reste ici, marquée « Vendu », pour montrer ce que nous savons faire. | تُحاك كل قطعة يدويًا في المغرب. لا توجد قطعتان متشابهتان: عندما تُباع قطعة تبقى هنا، مع إشارة «بيعت»، لتُظهر ما نصنعه. |
 | ☐ | `home.atelierQuestion` | Une question sur une pièce ? | سؤال عن قطعة؟ |
-| ☐ | `home.atelierCta` | Écrire à Nouhad | مراسلة نهاد |
+| ☐ | `home.atelierCta` | Nous écrire | راسلونا |
 | ☐ | `home.stepsTitle` | Comment commander | كيف تطلبون |
 | ☐ | `home.steps[0]` | Choisissez une pièce et confirmez votre commande ici, en quelques champs. | اختاروا قطعة وأكّدوا طلبكم هنا، في بضعة حقول. |
-| ☐ | `home.steps[1]` | Nouhad vous écrit sur WhatsApp pour confirmer la livraison et ses frais. | تراسلكم نهاد على واتساب لتأكيد التوصيل ومصاريفه. |
+| ☐ | `home.steps[1]` | Nous vous écrivons sur WhatsApp pour confirmer la livraison et ses frais. | نراسلكم على واتساب لتأكيد التوصيل ومصاريفه. |
 | ☐ | `home.steps[2]` | Vous payez en espèces à la livraison, partout au Maroc. | تدفعون نقدًا عند الاستلام، في جميع أنحاء المغرب. |
 | ☐ | `common.retry` | Réessayer | إعادة المحاولة |
 | ☐ | `common.loadErrorTitle` | La page ne s’est pas chargée | لم تُحمَّل الصفحة |
-| ☐ | `common.loadErrorBody` | Vérifiez votre connexion, puis réessayez. Vous pouvez aussi écrire à Nouhad sur WhatsApp. | تحقّقوا من الاتصال، ثم أعيدوا المحاولة. يمكنكم أيضًا مراسلة نهاد على واتساب. |
+| ☐ | `common.loadErrorBody` | Vérifiez votre connexion, puis réessayez. Vous pouvez aussi nous écrire sur WhatsApp. | تحقّقوا من الاتصال، ثم أعيدوا المحاولة. يمكنكم أيضًا مراسلتنا على واتساب. |
 
 ## Added in round 2 (the « Fouwwa » redesign)
 
