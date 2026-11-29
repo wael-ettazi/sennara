@@ -86,7 +86,7 @@ export function switchLocalePath(pathname: string, to: Locale): string {
 
 /**
  * Replaces `{name}` placeholders in a dictionary string.
- * `fill("Bonjour {shop}", { shop: "Crochet by Nouhad" })`.
+ * `fill("Bonjour {shop}", { shop: "Sennara" })`.
  */
 export function fill(template: string, values: Record<string, string | number>): string {
   return template.replace(/\{(\w+)\}/g, (match, key: string) =>

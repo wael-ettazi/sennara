@@ -11,7 +11,7 @@ import { emptyActionMessage } from "@/lib/validation/action-message";
 import { strings } from "@/lib/constants/strings";
 
 /**
- * Status dropdown plus a save button: nothing changes until Nouhad confirms, so
+ * Status dropdown plus a save button: nothing changes until the owner confirms, so
  * a mis-click cannot cancel a real order. A refusal (e.g. reviving an order
  * whose bag was sold again) is shown under the button.
  */

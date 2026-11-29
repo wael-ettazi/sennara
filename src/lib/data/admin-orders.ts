@@ -15,7 +15,7 @@ import {
  *
  * The shop never reads orders: checkout only inserts, and the confirmation page
  * gets its lines back from the transaction that created them. Everything here is
- * Nouhad's side.
+ * the shop's side.
  *
  * Item name and reference are read from `order_items` (snapshotted at order
  * time), not from `products`, so renaming or deactivating a piece never rewrites
@@ -129,7 +129,7 @@ export async function getAdminOrder(id: number): Promise<AdminOrderDetail | null
   };
 }
 
-/** Counts for the status tabs, so Nouhad sees where the orders stand. */
+/** Counts for the status tabs, so the owner sees where the orders stand. */
 export async function getOrderStatusCounts(): Promise<Record<OrderStatus, number>> {
   const rows = await db
     .select({ status: orders.status, count: sql<number>`count(*)::int` })
@@ -147,7 +147,7 @@ export async function getOrderStatusCounts(): Promise<Record<OrderStatus, number
  * Prefilled message for "Contacter le client sur WhatsApp" in the admin.
  *
  * The delivery fee is left as "…" on purpose: wa.me opens the composer with
- * the text ready to edit, so Nouhad has to fill the amount for the city before
+ * the text ready to edit, so the owner has to fill the amount for the city before
  * sending — the message never claims a price it does not know.
  */
 export function buildAdminOrderWhatsappMessage(order: AdminOrderDetail): string {
@@ -159,6 +159,6 @@ export function buildAdminOrderWhatsappMessage(order: AdminOrderDetail): string 
     .join(", ");
 
   return [
-    `Bonjour ${order.customerName}, c'est Nouhad de Crochet by Nouhad. Je confirme votre commande ${order.reference} : ${items}. Total : ${formatPrice(order.total)}, paiement à la livraison. Les frais de livraison pour ${order.city} sont de … MAD. Merci !`,
+    `Bonjour ${order.customerName}, c'est l'équipe Sennara. Je confirme votre commande ${order.reference} : ${items}. Total : ${formatPrice(order.total)}, paiement à la livraison. Les frais de livraison pour ${order.city} sont de … MAD. Merci !`,
   ].join("");
 }

@@ -9,7 +9,7 @@ import "../globals.css";
  * Root layout of the admin, the login page included.
  *
  * A root layout of its own (the shop's lives in `app/[lang]`), so the admin
- * has no language prefix and stays in French: it is for Nouhad only. Products
+ * has no language prefix and stays in French: it is for the shop owner only. Products
  * are still edited in both languages, see `components/admin/product-form.tsx`.
  *
  * Belt and braces next to `/robots`: even if a crawler somehow reaches

@@ -5,7 +5,7 @@ import { formatPrice } from "@/lib/format/money";
 import { SITE_URL } from "@/lib/constants/strings";
 
 /**
- * New-order email for Nouhad, through Resend's HTTP API.
+ * New-order email for the shop owner, through Resend's HTTP API.
  *
  * Deliberately fire-and-forget: the order is already saved by the time this
  * runs, so a missing key, a network error or a bad address must never turn a
@@ -66,7 +66,7 @@ export async function notifyNewOrder(orderId: number): Promise<void> {
         },
         body: JSON.stringify({
           from:
-            process.env.RESEND_FROM ?? "Crochet by Nouhad <onboarding@resend.dev>",
+            process.env.RESEND_FROM ?? "Sennara <onboarding@resend.dev>",
           to,
           subject: `Nouvelle commande ${order.reference}`,
           text,

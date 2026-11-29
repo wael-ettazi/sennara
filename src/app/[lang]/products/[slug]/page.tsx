@@ -120,7 +120,7 @@ export default async function ProductPage({
               )}
             </div>
             {/* Every piece is one of a kind, so the reference names this exact
-                item in Nouhad's notebook. */}
+                item in the owner's notebook. */}
             {product.reference ? (
               <p className="text-sm text-fil">
                 {t.product.reference} <bdi>{product.reference}</bdi>

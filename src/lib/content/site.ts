@@ -1,7 +1,7 @@
 /**
  * Site content that isn't a product and isn't interface text.
  *
- * The "L'atelier" band on the home page shows a photo of Nouhad's hands at
+ * The "L'atelier" band on the home page shows a photo of the workshop at
  * work when one is set here. Until then the band is text only: the site never
  * shows a stock picture in its place.
  *

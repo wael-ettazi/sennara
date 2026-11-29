@@ -87,7 +87,7 @@ export default async function HomePage({ searchParams }: PageProps<"/[lang]">) {
             actions={
               <Button
                 variant="outline"
-                render={<a href={INSTAGRAM_URL} target="_blank" rel="noopener noreferrer" />}
+                render={<a href={INSTAGRAM_URL} />}
               >
                 {t.shop.comingSoonInstagram}
               </Button>
@@ -130,7 +130,7 @@ export default async function HomePage({ searchParams }: PageProps<"/[lang]">) {
 
 /**
  * "L'atelier": who makes the pieces, in a few honest lines, on a full-width
- * Naanaa (mint) band with Laine text (7.1:1). With a photo of Nouhad's hands
+ * Naanaa (mint) band with Laine text (7.1:1). With a photo of the workshop
  * (set in `lib/content/site.ts`) the band holds it beside the words; without
  * one it stays text, never a stock picture.
  */
@@ -198,7 +198,7 @@ function ComingSoon({
       body={`${t.shop.comingSoonTitle} ${t.shop.comingSoonBody}`}
       actions={
         <>
-          <Button render={<a href={INSTAGRAM_URL} target="_blank" rel="noopener noreferrer" />}>
+          <Button render={<a href={INSTAGRAM_URL} />}>
             <InstagramIcon data-icon="inline-start" aria-hidden="true" />
             {t.shop.comingSoonInstagram}
           </Button>

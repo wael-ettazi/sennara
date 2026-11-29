@@ -28,7 +28,7 @@ class ResoldError extends Error {}
  * - cancelling gives the order's bags back to the shop;
  * - moving an order OUT of "cancelled" takes them back, with the same
  *   conditional UPDATE as checkout. If a bag was bought by someone else in the
- *   meantime, nothing changes and Nouhad is told why.
+ *   meantime, nothing changes and the owner is told why.
  */
 export async function updateOrderStatus(
   _previous: ActionMessage,

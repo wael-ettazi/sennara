@@ -10,17 +10,17 @@ import type { Dictionary } from "./fr";
  * House rules for this file:
  * - The visitor is addressed in the plural of politeness (تصفّحوا، سلتكم),
  *   which reads as neutral for women and men alike.
- * - The brand stays in Latin letters: "Crochet by Nouhad".
+ * - The brand stays in Latin letters in the wordmark and metadata: "Sennara" (صنارة in running text).
  * - Digits are Western (0–9), as on the rest of the site.
  * - Quotes use « » like the French copy.
  */
 const ar: Dictionary = {
-  siteName: "Crochet by Nouhad",
+  siteName: "Sennara",
   tagline: "إبداعات كروشيه مصنوعة يدويًا",
 
   meta: {
     description:
-      "حقائب وأوشحة وإكسسوارات تصنعها نهاد بيديها. كل قطعة فريدة، صُنعت بكثير من الوقت والخيط.",
+      "حقائب وأوشحة وإكسسوارات مصنوعة يدويًا بالكروشيه. كل قطعة فريدة، صُنعت بكثير من الوقت والخيط.",
     notFoundTitle: "الصفحة غير موجودة",
   },
 
@@ -38,7 +38,7 @@ const ar: Dictionary = {
   hero: {
     eyebrow: "كروشيه مصنوع يدويًا",
     title: "قطع فريدة، تُحاك واحدةً تلو الأخرى",
-    body: "حقائب وأوشحة وإكسسوارات تصنعها نهاد بيديها. كل قطعة فريدة، صُنعت بكثير من الوقت والخيط.",
+    body: "حقائب وأوشحة وإكسسوارات مصنوعة يدويًا بالكروشيه. كل قطعة فريدة، صُنعت بكثير من الوقت والخيط.",
     ctaShop: "عرض المجموعة",
     ctaWhatsapp: "الطلب عبر واتساب",
     note: "الدفع عند الاستلام، في جميع أنحاء المغرب.",
@@ -47,14 +47,14 @@ const ar: Dictionary = {
   home: {
     atelierTitle: "الورشة",
     atelierBody:
-      "تحيك نهاد كل قطعة بيديها، في بيتها بالمغرب. لا توجد قطعتان متشابهتان: عندما تُباع قطعة تبقى هنا، مع إشارة «بيعت»، لتُظهر ما تصنعه يداها.",
+      "تُحاك كل قطعة يدويًا في المغرب. لا توجد قطعتان متشابهتان: عندما تُباع قطعة تبقى هنا، مع إشارة «بيعت»، لتُظهر ما نصنعه.",
     atelierQuestion: "سؤال عن قطعة؟",
-    atelierCta: "مراسلة نهاد",
+    atelierCta: "راسلونا",
     viewPiece: "شاهدوا القطعة",
     stepsTitle: "كيف تطلبون",
     steps: [
       "اختاروا قطعة وأكّدوا طلبكم هنا، في بضعة حقول.",
-      "تراسلكم نهاد على واتساب لتأكيد التوصيل ومصاريفه.",
+      "نراسلكم على واتساب لتأكيد التوصيل ومصاريفه.",
       "تدفعون نقدًا عند الاستلام، في جميع أنحاء المغرب.",
     ],
   },
@@ -173,12 +173,12 @@ const ar: Dictionary = {
 
   order: {
     title: "تم استلام الطلب",
-    body: "ستتواصل معكم نهاد عبر واتساب لتأكيد الطلب.",
+    body: "سنتواصل معكم عبر واتساب لتأكيد الطلب.",
     reference: "رقم الطلب",
     itemFallback: "قطعة",
     keepShopping: "العودة إلى المتجر",
     whatsapp: "للتسريع: إرسال طلبي عبر واتساب",
-    whatsappOptional: "اختياري — ستتواصل معكم نهاد على أي حال.",
+    whatsappOptional: "اختياري — سنتواصل معكم على أي حال.",
     notFound: "هذا الطلب غير موجود.",
   },
 
@@ -218,7 +218,7 @@ const ar: Dictionary = {
     terms: {
       title: "الشروط العامة للبيع",
       description:
-        "الشروط العامة للبيع لدى Crochet by Nouhad — إبداعات كروشيه حرفية، والدفع عند الاستلام.",
+        "الشروط العامة للبيع لدى صنارة — إبداعات كروشيه حرفية، والدفع عند الاستلام.",
       sections: [
         {
           title: "المنتجات",
@@ -245,7 +245,7 @@ const ar: Dictionary = {
     privacy: {
       title: "سياسة الخصوصية",
       description:
-        "سياسة الخصوصية لدى Crochet by Nouhad — ما البيانات التي تُجمع عند الطلب وكيف تُستخدم.",
+        "سياسة الخصوصية لدى صنارة — ما البيانات التي تُجمع عند الطلب وكيف تُستخدم.",
       sections: [
         {
           title: "البيانات المجمَّعة",
@@ -277,7 +277,7 @@ const ar: Dictionary = {
     close: "إغلاق",
     retry: "إعادة المحاولة",
     loadErrorTitle: "لم تُحمَّل الصفحة",
-    loadErrorBody: "تحقّقوا من الاتصال، ثم أعيدوا المحاولة. يمكنكم أيضًا مراسلة نهاد على واتساب.",
+    loadErrorBody: "تحقّقوا من الاتصال، ثم أعيدوا المحاولة. يمكنكم أيضًا مراسلتنا على واتساب.",
   },
 };
 

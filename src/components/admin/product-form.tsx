@@ -21,7 +21,7 @@ export type ProductFormDefaults = {
   descriptionFr: string;
   descriptionAr: string;
   categoryId: number | "";
-  /** Stored in centimes; shown to Nouhad in dirhams. */
+  /** Stored in centimes; shown to the owner in dirhams. */
   price: number;
   slug: string;
   reference: string;

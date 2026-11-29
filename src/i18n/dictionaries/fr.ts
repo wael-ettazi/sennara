@@ -8,16 +8,16 @@
  * `@/i18n/config`. Plural strings are objects keyed by `Intl.PluralRules`
  * categories and read with `plural()` from `@/i18n/format`.
  *
- * The admin is not translated (it is for Nouhad only); its strings stay in
+ * The admin is not translated (it is for the shop owner only); its strings stay in
  * `@/lib/constants/strings`.
  */
 const fr = {
-  siteName: "Crochet by Nouhad",
+  siteName: "Sennara",
   tagline: "Créations au crochet, faites main",
 
   meta: {
     description:
-      "Sacs, écharpes et accessoires réalisés à la main par Nouhad. Chaque pièce est unique, faite avec du temps et beaucoup de fil.",
+      "Sacs, écharpes et accessoires crochetés à la main. Chaque pièce est unique, faite avec du temps et beaucoup de fil.",
     notFoundTitle: "Page introuvable",
   },
 
@@ -35,7 +35,7 @@ const fr = {
   hero: {
     eyebrow: "Fait main au crochet",
     title: "Des pièces uniques, crochées une à une",
-    body: "Sacs, écharpes et accessoires réalisés à la main par Nouhad. Chaque pièce est unique, faite avec du temps et beaucoup de fil.",
+    body: "Sacs, écharpes et accessoires crochetés à la main. Chaque pièce est unique, faite avec du temps et beaucoup de fil.",
     ctaShop: "Voir la collection",
     ctaWhatsapp: "Commander sur WhatsApp",
     note: "Paiement à la livraison, partout au Maroc.",
@@ -44,14 +44,14 @@ const fr = {
   home: {
     atelierTitle: "L’atelier",
     atelierBody:
-      "Chaque pièce est crochetée à la main par Nouhad, chez elle, au Maroc. Aucune n’existe en double : quand une pièce est vendue, elle reste ici, marquée « Vendu », pour montrer ce que ses mains savent faire.",
+      "Chaque pièce est crochetée à la main, au Maroc. Aucune n’existe en double : quand une pièce est vendue, elle reste ici, marquée « Vendu », pour montrer ce que nous savons faire.",
     atelierQuestion: "Une question sur une pièce ?",
-    atelierCta: "Écrire à Nouhad",
+    atelierCta: "Nous écrire",
     viewPiece: "Voir la pièce",
     stepsTitle: "Comment commander",
     steps: [
       "Choisissez une pièce et confirmez votre commande ici, en quelques champs.",
-      "Nouhad vous écrit sur WhatsApp pour confirmer la livraison et ses frais.",
+      "Nous vous écrivons sur WhatsApp pour confirmer la livraison et ses frais.",
       "Vous payez en espèces à la livraison, partout au Maroc.",
     ],
   },
@@ -167,12 +167,12 @@ const fr = {
 
   order: {
     title: "Commande reçue",
-    body: "Nouhad vous contactera sur WhatsApp pour confirmer votre commande.",
+    body: "Nous vous contacterons sur WhatsApp pour confirmer votre commande.",
     reference: "Numéro de commande",
     itemFallback: "Pièce",
     keepShopping: "Retourner à la boutique",
     whatsapp: "Accélérer : envoyer ma commande sur WhatsApp",
-    whatsappOptional: "Facultatif — Nouhad vous contactera de toute façon.",
+    whatsappOptional: "Facultatif — nous vous contacterons de toute façon.",
     notFound: "Cette commande est introuvable.",
   },
 
@@ -184,7 +184,7 @@ const fr = {
     cancelled: "Annulée",
   },
 
-  /** Prefilled WhatsApp messages. Sent to Nouhad in the visitor's language. */
+  /** Prefilled WhatsApp messages. Sent to the shop in the visitor's language. */
   whatsapp: {
     info: "Bonjour {shop}, j'aimerais des informations sur vos créations.",
     question: "Bonjour {shop}, j'ai une question.",
@@ -213,7 +213,7 @@ const fr = {
     terms: {
       title: "Conditions générales de vente",
       description:
-        "Conditions générales de vente de Crochet by Nouhad — créations artisanales au crochet, paiement à la livraison.",
+        "Conditions générales de vente de Sennara — créations artisanales au crochet, paiement à la livraison.",
       sections: [
         {
           title: "Produits",
@@ -240,7 +240,7 @@ const fr = {
     privacy: {
       title: "Politique de confidentialité",
       description:
-        "Politique de confidentialité de Crochet by Nouhad — quelles données sont collectées lors d'une commande et comment elles sont utilisées.",
+        "Politique de confidentialité de Sennara — quelles données sont collectées lors d'une commande et comment elles sont utilisées.",
       sections: [
         {
           title: "Données collectées",
@@ -272,7 +272,7 @@ const fr = {
     close: "Fermer",
     retry: "Réessayer",
     loadErrorTitle: "La page ne s’est pas chargée",
-    loadErrorBody: "Vérifiez votre connexion, puis réessayez. Vous pouvez aussi écrire à Nouhad sur WhatsApp.",
+    loadErrorBody: "Vérifiez votre connexion, puis réessayez. Vous pouvez aussi nous écrire sur WhatsApp.",
   },
 };
 

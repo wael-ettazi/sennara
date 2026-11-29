@@ -39,7 +39,7 @@ export function LoginForm({ from }: { from: string }) {
           autoComplete="email"
           required
           autoFocus
-          placeholder="admin@crochetbynouhad.ma"
+          placeholder="admin@sennara.example"
         />
       </div>
 

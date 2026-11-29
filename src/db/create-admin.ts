@@ -7,7 +7,7 @@ import { users } from "./schema";
 /**
  * Creates (or re-sets the password of) the admin account.
  *
- *   npm run create-admin -- admin@crochetbynouhad.ma 'un-mot-de-passe-solide'
+ *   npm run create-admin -- admin@sennara.example 'un-mot-de-passe-solide'
  *
  * The password is hashed with bcrypt before it touches the database — the plain
  * password is never stored. Running it again with the same address only updates
@@ -23,7 +23,7 @@ async function main() {
   if (!email || !password) {
     console.error(
       "Usage: npm run create-admin -- <email> <mot-de-passe>\n" +
-        "Example: npm run create-admin -- admin@crochetbynouhad.ma 'quatre-mots-au-hasard'",
+        "Example: npm run create-admin -- admin@sennara.example 'quatre-mots-au-hasard'",
     );
     process.exit(1);
   }

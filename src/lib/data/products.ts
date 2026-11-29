@@ -115,7 +115,7 @@ export async function getActiveProducts(
       images: { orderBy: (img, { asc }) => [asc(img.position)] },
       category: true,
     },
-    // Newest bags first: what Nouhad just finished is what visitors see first.
+    // Newest bags first: what was just finished is what visitors see first.
     orderBy: (p, { desc }) => [desc(p.createdAt), desc(p.id)],
   });
 

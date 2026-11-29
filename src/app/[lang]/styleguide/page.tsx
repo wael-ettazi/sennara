@@ -79,7 +79,7 @@ const L = {
     sold: "Vendue",
     steps_: [
       "Choisissez une pièce. Elle est unique, elle est réservée pour vous.",
-      "Nouhad vous écrit sur WhatsApp pour confirmer.",
+      "Nous vous écrivons sur WhatsApp pour confirmer.",
       "Vous payez à la livraison, partout au Maroc.",
     ],
     placeholderNote: "Texte provisoire : les étapes définitives viendront avec la refonte des pages.",
@@ -127,7 +127,7 @@ const L = {
     sold: "بيعت",
     steps_: [
       "اختاروا قطعة. إنها فريدة، وتُحجز لكم.",
-      "تراسلكم نهاد على واتساب للتأكيد.",
+      "نراسلكم على واتساب للتأكيد.",
       "تدفعون عند الاستلام، في جميع أنحاء المغرب.",
     ],
     placeholderNote: "نص مؤقت: الخطوات النهائية تأتي مع إعادة تصميم الصفحات.",
@@ -257,7 +257,7 @@ export default async function StyleguidePage() {
             <p className="max-w-prose">
               {t.legal.terms.sections[0].body} {l.mixed} <Price centimes={25000} lang={lang} />
               {lang === "ar" ? "، " : ", "}
-              <bdi>Crochet by Nouhad</bdi> <bdi>CN-0002</bdi>.
+              <bdi>Sennara</bdi> <bdi>CN-0002</bdi>.
             </p>
           </Specimen>
           <Specimen label="sm · Readex Pro 350, Fil">

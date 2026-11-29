@@ -2,7 +2,7 @@ import { strings } from "@/lib/constants/strings";
 import type { OrderStatus } from "@/lib/constants/order-statuses";
 
 /**
- * Status shown as words, not colours: Nouhad reads the list first and the badge
+ * Status shown as words, not colours: the owner reads the list first and the badge
  * second, and colour alone is not information.
  */
 export function orderStatusLabel(status: OrderStatus): string {

@@ -2,7 +2,7 @@
  * Which image hosts `next/image` is allowed to optimise.
  *
  * `next/image` refuses to fetch a host it has not been told about, which would
- * leave a broken image on the shop the moment Nouhad pastes a link from a new
+ * leave a broken image on the shop the moment the owner pastes a link from a new
  * host. So instead of trusting every host, anything not on this list is
  * rendered with `unoptimized` — the browser loads the original file directly.
  *

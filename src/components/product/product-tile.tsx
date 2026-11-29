@@ -13,7 +13,7 @@ import type { ProductSummary } from "@/lib/data/products"
  * No card, border or shadow; the whole tile is one link.
  *
  * A sold piece stays, marked "Vendu" in place of its price, because it shows
- * what Nouhad can make. Hover only underlines the name: the photo is left
+ * what the shop can make. Hover only underlines the name: the photo is left
  * alone (no zoom), it is her work and should look as it is.
  */
 export function ProductTile({

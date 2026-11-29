@@ -79,7 +79,7 @@ export async function SiteFooter() {
           >
             WhatsApp
           </a>
-          <a href={INSTAGRAM_URL} target="_blank" rel="noopener noreferrer" className={`${link} flex items-center gap-2`}>
+          <a href={INSTAGRAM_URL} className={`${link} flex items-center gap-2`}>
             <InstagramIcon className="size-4" aria-hidden="true" />
             {t.footer.instagram}
           </a>

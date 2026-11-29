@@ -2,11 +2,11 @@
  * Strings of the admin, in French, plus the site-wide constants below.
  *
  * The public shop is in French and Arabic: its text lives in the dictionaries
- * under `src/i18n/dictionaries/`, not here. The admin is for Nouhad only and
+ * under `src/i18n/dictionaries/`, not here. The admin is for the shop owner only and
  * stays in French.
  */
 export const strings = {
-  siteName: "Crochet by Nouhad",
+  siteName: "Sennara",
   admin: {
     title: "Administration",
     soldOut: "Vendu",
@@ -123,8 +123,8 @@ export const strings = {
   },
 } as const;
 
-/** Instagram handle placeholder — replace with the real account when known. */
-export const INSTAGRAM_URL = "https://instagram.com/crochetbynouhad";
+/** No Instagram account yet: the links point nowhere. Put the real URL here when there is one. */
+export const INSTAGRAM_URL = "#";
 
 /**
  * Canonical site origin, used for metadata/OG URLs, the sitemap and robots.txt.

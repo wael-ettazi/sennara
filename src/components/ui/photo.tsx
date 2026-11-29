@@ -5,7 +5,7 @@ import { cn } from "cn"
 import { isOptimizableImageUrl } from "@/lib/constants/images"
 
 /**
- * A photo of Nouhad's work: 24px corners on an undyed-wool (Laine) ground, so
+ * A photo of the shop's work: 24px corners on an undyed-wool (Laine) ground, so
  * the rose page never tints the yarn. No border, no shadow. Text never sits
  * on top of it; badges are solid pills.
  *

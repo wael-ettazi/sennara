@@ -99,7 +99,7 @@ export async function getOrderSummaryByToken(
 /**
  * The message behind "Envoyer ma commande sur WhatsApp" on the confirmation
  * page, in the language the customer ordered in. Built from the SAVED order,
- * so it always matches what Nouhad will see.
+ * so it always matches what the owner will see.
  */
 export function buildOrderWhatsappMessage(
   order: OrderSummary,

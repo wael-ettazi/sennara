@@ -4,7 +4,7 @@ ALTER TABLE "products" ADD COLUMN "is_sold_out" boolean DEFAULT false NOT NULL;
 
 -- Only crochet bags are made today. The scarves and accessories are seeded
 -- sample rows: hide them (never delete) and mark both categories as coming
--- soon. Nouhad flips a category live again from /admin/categories.
+-- soon. the owner flips a category live again from /admin/categories.
 UPDATE "products"
 SET "is_active" = false
 WHERE "category_id" IN (
