@@ -115,14 +115,26 @@ const PRODUCTS: {
   {
     slug: "paniers-en-cordon",
     category: "maison-et-bebe",
-    nameFr: "Paniers en cordon (lot de 2)",
-    nameAr: "سلتان من الحبل (مجموعة من 2)",
+    nameFr: "Paniers au crochet (lot de 2)",
+    nameAr: "سلتان بالكروشيه (مجموعة من 2)",
     descriptionFr:
-      "Deux petits paniers en cordon crocheté, en dégradés de rouge et d'orange, ornés d'une étiquette en bois.",
+      "Deux petits paniers au crochet, blanc et crème, au bord retourné, pour ranger les petits objets.",
     descriptionAr:
-      "سلتان صغيرتان من الحبل المشغول بالكروشيه بتدرجات الأحمر والبرتقالي، مع بطاقة خشبية.",
+      "سلتان صغيرتان مشغولتان بالكروشيه بالأبيض والكريمي، بحافة مطوية، لتنظيم الأغراض الصغيرة.",
     priceMad: 160, // estimate, for the pair
     images: ["/products/paniers-cordon.jpg"],
+  },
+  {
+    slug: "grand-panier-rangement",
+    category: "maison-et-bebe",
+    nameFr: "Grand panier de rangement",
+    nameAr: "سلة تخزين كبيرة",
+    descriptionFr:
+      "Grand panier en cordon crocheté, beige avec un bord taupe et deux anses, pratique pour ranger les jouets.",
+    descriptionAr:
+      "سلة كبيرة من الحبل المشغول بالكروشيه بالبيج مع حافة بنية رمادية ويدين، مناسبة لتخزين الألعاب.",
+    priceMad: 220, // estimate (not in the original list: added with the second basket photo)
+    images: ["/products/grand-panier.jpg"],
   },
   // The two blankets come last: the newest piece is the one the home hero shows.
   {
@@ -166,8 +178,13 @@ async function seed() {
     categoryIds.set(c.slug, row.id);
   }
 
-  for (const p of PRODUCTS) {
+  // A fixed creation time per piece, in list order, so the last one (the newest)
+  // is always the one the home hero shows, however many times the seed runs.
+  const BASE_TIME = Date.UTC(2026, 0, 1);
+
+  for (const [index, p] of PRODUCTS.entries()) {
     const values = {
+      createdAt: new Date(BASE_TIME + index * 60_000),
       slug: p.slug,
       categoryId: categoryIds.get(p.category)!,
       nameFr: p.nameFr,

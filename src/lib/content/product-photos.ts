@@ -51,8 +51,12 @@ export const PRODUCT_PHOTO_ALT: Record<string, { fr: string; ar: string }> = {
     ar: "لقطة قريبة لبطانية مشغولة بالكروشيه على شكل نجمة بأشعة وردية وكريمية حول قلب وردي فاتح",
   },
   "/products/paniers-cordon.jpg": {
-    fr: "Deux petits paniers en cordon crocheté, en dégradés de rouge et d'orange, avec une étiquette en bois",
-    ar: "سلتان صغيرتان من الحبل المشغول بالكروشيه بتدرجات الأحمر والبرتقالي، مع بطاقة خشبية",
+    fr: "Deux petits paniers au crochet blanc et crème sur une étagère : l'un contient des cotons, l'autre des cotons-tiges",
+    ar: "سلتان صغيرتان مشغولتان بالكروشيه بالأبيض والكريمي على رف: إحداهما فيها قطن والأخرى فيها أعواد قطنية",
+  },
+  "/products/grand-panier.jpg": {
+    fr: "Grand panier en cordon crocheté beige à bord taupe et deux anses, rempli de jouets en briques colorées, posé sur un parquet",
+    ar: "سلة كبيرة من الحبل المشغول بالكروشيه بالبيج بحافة بنية رمادية ويدين، مليئة بألعاب مكعبات ملونة، موضوعة على أرضية خشبية",
   },
 };
 
