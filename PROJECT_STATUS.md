@@ -146,7 +146,8 @@ crochetbynouhad/
 ```
 
 Note: `src/proxy.ts` is Next 16's replacement for `middleware.ts` (the build
-reports it as "Proxy (Middleware)").
+reports it as "Proxy (Middleware)"). `AGENTS.md` holds
+the Next.js agent rules.
 
 ---
 
