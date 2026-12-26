@@ -1,4 +1,4 @@
-# PROJECT_STATUS.md — Crochet by Nouhad
+# PROJECT_STATUS.md — Sennara
 
 Audit date: 2026-10-10. Language: French storefront, single-admin shop for a
 crochet maker. Cash-on-delivery, guest orders, WhatsApp-first contact.
