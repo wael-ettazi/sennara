@@ -858,7 +858,7 @@ supports a fee.
 
 - **Deployed?** Not from this working copy: there is **no `.vercel` directory**
   and no deployment config in the repo. Git remote is
-  `git@github.com:GreatLoveV/crochetbynouhad.git`. Three commits exist
+  `git@github.com:wael-ettazi/sennara.git`. Three commits exist
   (`fe53dfb` initial, `97932f5` shop/cart/checkout/admin, `f05a965` "Prepare for
   deployment"). There are **uncommitted changes** (see below), so the tip of
   `main` is not the current working tree.
